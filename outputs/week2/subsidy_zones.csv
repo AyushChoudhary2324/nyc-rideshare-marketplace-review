@@ -1,0 +1,26 @@
+borough,zone,pu_zone,trips,subsidised_trips,pct_subsidised,avg_subsidy_usd
+Queens,JFK Airport,132,1046063,175606,16.8,7.1
+Brooklyn,Crown Heights North,61,775314,96597,12.5,3.31
+Brooklyn,East New York,76,650909,92170,14.2,3.62
+Brooklyn,Bushwick South,37,644430,77230,12.0,3.49
+Queens,Jamaica,130,458215,69860,15.2,3.6
+Brooklyn,Flatbush/Ditmas Park,89,479310,67756,14.1,3.5
+Queens,Astoria,7,570171,65223,11.4,3.57
+Manhattan,Central Harlem North,42,541618,64554,11.9,3.37
+Manhattan,Washington Heights South,244,462855,63668,13.8,3.59
+Queens,LaGuardia Airport,138,1098280,63381,5.8,5.49
+Brooklyn,Prospect-Lefferts Gardens,188,453218,60835,13.4,3.36
+Manhattan,East Harlem North,74,423066,59662,14.1,3.45
+Bronx,Mott Haven/Port Morris,168,391098,59505,15.2,3.39
+Queens,Elmhurst,82,422733,59365,14.0,3.45
+Queens,Jackson Heights,129,455248,58764,12.9,3.45
+Queens,Long Island City/Hunters Point,145,490600,57896,11.8,3.47
+Brooklyn,Bedford,17,496013,57499,11.6,3.22
+Brooklyn,Stuyvesant Heights,225,474945,57498,12.1,3.32
+Brooklyn,Canarsie,39,434893,56023,12.9,3.52
+Brooklyn,Park Slope,181,590256,55872,9.5,3.35
+Brooklyn,Brownsville,35,367000,54470,14.8,3.47
+Queens,Flushing,92,306260,52860,17.3,3.86
+Brooklyn,Bushwick North,36,477550,52293,11.0,3.43
+Bronx,Williamsbridge/Olinville,254,298947,50837,17.0,3.48
+Manhattan,East Harlem South,75,383847,49260,12.8,3.82

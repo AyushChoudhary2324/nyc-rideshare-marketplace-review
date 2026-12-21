@@ -5,18 +5,23 @@
 **Data:** NYC TLC High Volume For-Hire Vehicle trip records: every completed Uber and Lyft trip in New York City. 120.6M trips across Jan–Mar 2024 and Jan–Mar 2025 (the same months before and after congestion pricing began on Jan 5, 2025).
 **Stack:** DuckDB (SQL), Power BI, Python (download and orchestration only).
 
-> Status: data pipeline and quality checks complete; core analysis (wait hotspots, driver pay, take rate) in progress. Dashboard and memo to follow.
+> Status: data pipeline, quality checks and core analysis (wait hotspots, driver pay, take rate) complete. Next: airports, congestion pricing, dashboard and memo.
 
 ## Key findings
 
-_To be filled from the analysis. Each finding = one sentence with a number._
+Comparing Jan–Mar 2025 with Jan–Mar 2024 (59.6M trips each period; Uber 74% of trips):
 
-1. [Wait hotspots]
-2. [Driver pay: real change or trip-mix shift]
-3. [Take rate pattern]
-4. [Congestion pricing impact]
+1. **Long waits are concentrated at the airports in the evening.** In 2025, 49 of 12,360 zone-hour slots (0.4%) account for 22% of all excess rider wait time citywide. JFK and LaGuardia make up 88% of that hotspot wait (up from 67% in 2024), 77% of it between 7 PM and 1 AM, when their 90th-percentile wait reaches 13–18 minutes, about 1.8x the city's.
+2. **Uber riders are waiting longer.** Uber's 90th-percentile wait rose from 7.4 to 8.3 minutes (+13%), while Lyft's stayed flat at 8.2 minutes.
+3. **Driver pay is not falling.** Pay per hour on trip rose 4.6% at Uber ($59.87 → $62.63) and 3.2% at Lyft ($57.93 → $59.76). A trip-length mix check shows this is a real rate increase: shifts in short vs long trips explain under 1 percentage point of the change.
+4. **Uber is keeping a bigger share of each fare.** Uber's take rate rose from 23.1% to 25.3% because average fares rose 5.4% ($24.76 → $26.10) while average driver pay per trip rose only 2.5%. The rise is sharpest on trips under 2 miles, where Uber's take went from 30.4% to 36.2%. Lyft's take rate dipped from 22.6% to 22.1%.
+5. **Short trips subsidise long ones.** About 1 in 10 trips pays the driver more than the rider's fare. At Uber, 22.6% of 10+ mile trips are subsidised against 5.0% of trips under 2 miles; Lyft subsidises half as often (6.0% of trips vs Uber's 12.0%). JFK pickups are the biggest single source: 16.8% subsidised, at $7.10 per subsidised trip.
 
-**Recommendation:** see [memo.md](memo.md).
+**Open question for the congestion pricing analysis:** the late-night weekend hotspots of 2024 in Lower Manhattan (Lower East Side, East Village, West Village, SoHo) are absent in 2025. These zones are inside the Congestion Relief Zone; whether pricing caused the change is tested next, not assumed.
+
+Definitions for every metric are in [metrics.md](metrics.md). Pay is per hour *on trip*: idle and en-route time are not in the data.
+
+**Recommendation:** see [memo.md](memo.md) (in progress).
 
 ## Dashboard
 

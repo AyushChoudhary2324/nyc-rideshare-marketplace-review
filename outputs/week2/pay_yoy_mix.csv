@@ -1,0 +1,7 @@
+base_year,latest_year,company,mo,pay_hr_base,pay_hr_latest,pct_change_total,pct_change_rate,pct_points_mix_effect
+2024,2025,Lyft,1,57.69,59.48,3.1,3.8,-0.7
+2024,2025,Lyft,2,57.15,58.74,2.8,3.6,-0.8
+2024,2025,Lyft,3,58.82,60.84,3.4,3.9,-0.5
+2024,2025,Uber,1,59.55,61.83,3.8,3.5,0.3
+2024,2025,Uber,2,60.25,61.48,2.0,1.8,0.3
+2024,2025,Uber,3,59.82,64.63,8.0,7.5,0.5
