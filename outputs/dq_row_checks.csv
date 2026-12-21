@@ -1,0 +1,13 @@
+check_name,n_rows,pct_of_rows
+total_rows,120585872,100.0
+not_uber_or_lyft,0,0.0
+pickup_before_request,1177295,0.976
+dropoff_not_after_pickup,19,0.0
+wait_over_60_min,8470,0.007
+zero_or_negative_miles,16582,0.014
+trip_time_out_of_range,9983,0.008
+fare_zero_or_negative,100227,0.083
+driver_pay_negative,929,0.001
+driver_paid_more_than_fare,12864236,10.668
+unknown_zone,4858104,4.029
+pickup_outside_file_month,0,0.0

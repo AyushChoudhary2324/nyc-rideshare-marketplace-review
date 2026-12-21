@@ -1,0 +1,8 @@
+# Raw data and the database are too big for GitHub; anyone can rebuild them with the scripts
+data/raw/*
+!data/raw/.gitkeep
+*.duckdb
+*.duckdb.wal
+*.part
+__pycache__/
+.venv/
