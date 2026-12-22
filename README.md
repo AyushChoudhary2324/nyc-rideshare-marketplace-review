@@ -63,6 +63,7 @@ pip install -r requirements.txt
 python scripts/download.py 2024-01 2025-06   # about 400-500 MB per month
 python run_week1.py                          # builds marketplace.duckdb + outputs/
 python run_week2.py                          # analysis tables + outputs/week2/
+python run_week3.py                          # airports, congestion pricing, sizing + outputs/week3/
 ```
 
 ## Repo structure
@@ -75,8 +76,12 @@ sql/02_trips_clean.sql       cleaned trip table with derived columns
 sql/03_wait_hotspots.sql     module 1: zone x hour wait times, hotspots
 sql/04_driver_pay.sql        module 2: driver pay trends, rate vs trip-mix split
 sql/05_take_rate.sql         module 3: take rate, subsidised trips
+sql/06_airports.sql          module 4: airport pay and break-even queue time
+sql/07_congestion_pricing.sql module 5: congestion pricing difference-in-differences
+sql/08_opportunity_sizing.sql module 6: value of fixing the wait hotspots
 run_week1.py                 runs 00-02, exports quality results
 run_week2.py                 runs 03-05, exports analysis tables
+run_week3.py                 runs 06-08, exports analysis tables
 metrics.md                   metric definitions
 outputs/                     quality check results (CSV)
 dashboard/                   Power BI file + screenshots
