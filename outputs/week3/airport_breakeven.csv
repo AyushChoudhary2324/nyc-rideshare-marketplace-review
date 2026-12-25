@@ -1,0 +1,9 @@
+company,yr,airport,trips,avg_pay,avg_trip_min,city_pay_per_trip_hour,breakeven_queue_min
+Lyft,2024,JFK,246752,50.39,41.5,57.06,11.5
+Lyft,2024,LaGuardia,294774,35.35,31.4,57.06,5.8
+Lyft,2025,JFK,245372,56.85,44.8,58.67,13.3
+Lyft,2025,LaGuardia,306067,37.76,31.4,58.67,7.2
+Uber,2024,JFK,810195,52.46,42.2,58.92,11.2
+Uber,2024,LaGuardia,772871,37.14,31.8,58.92,6.0
+Uber,2025,JFK,800691,55.82,42.7,61.53,11.7
+Uber,2025,LaGuardia,792213,38.71,30.7,61.53,7.0

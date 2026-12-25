@@ -1,0 +1,11 @@
+zone,hotspot_slots,hotspot_trips_per_day,avg_fare,gross_bookings_lost_low_usd_month,gross_bookings_lost_high_usd_month,platform_revenue_lost_low_usd_month,platform_revenue_lost_high_usd_month
+JFK Airport,28,12714.0,68.16,1299924.0,3899771.0,318356.0,955068.0
+LaGuardia Airport,8,4984.0,50.94,380838.0,1142513.0,93269.0,279806.0
+Midtown Center,2,1392.0,44.29,92470.0,277409.0,22646.0,67939.0
+Times Sq/Theatre District,2,1273.0,43.51,83088.0,249265.0,20349.0,61046.0
+Penn Station/Madison Sq West,2,440.0,46.17,30471.0,91413.0,7462.0,22387.0
+Garment District,1,193.0,44.79,12968.0,38903.0,3176.0,9527.0
+Flushing,2,280.0,24.46,10273.0,30818.0,2516.0,7548.0
+Brooklyn Navy Yard,2,94.0,59.43,8380.0,25140.0,2052.0,6157.0
+Maspeth,1,148.0,34.11,7572.0,22716.0,1854.0,5563.0
+Woodlawn/Wakefield,1,52.0,22.03,1719.0,5156.0,421.0,1263.0
